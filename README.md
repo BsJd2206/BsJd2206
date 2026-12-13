@@ -21,7 +21,7 @@ Sistema de automação para ar-condicionado. Cuidei do **CSS** e da **criação 
 
 ### Pokédex
 Projeto de estudo em JavaScript que consulta a [PokéAPI](https://pokeapi.co/).
-[Ver repositório](https://github.com/BsJd2206/pokedex)
+[Testar online](https://bsjd2206.github.io/pokedex/) · [Ver repositório](https://github.com/BsJd2206/pokedex)
 
 ## Contato
 
