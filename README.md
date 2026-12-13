@@ -1,8 +1,8 @@
 # Beatriz Sena Jardim
 
-Estudante de Desenvolvimento de Sistemas na ETEC Rodrigues de Abreu (Bauru/SP). Busco uma oportunidade na **área de dados**.
+Técnica em Desenvolvimento de Sistemas pela ETEC Rodrigues de Abreu (Bauru/SP) e estudante de Ciência de Dados na Uninter. Busco uma oportunidade na **área de dados**.
 
-## O que venho estudando
+## Conhecimentos
 
 - **Banco de dados:** SQL, MySQL e SQLite
 - **Modelagem de dados:** modelos conceitual e lógico (DER)
